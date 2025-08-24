@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.css">
+  <title>Saint-Media</title>
+</head>
+<body>
+  
+  <nav>
+        <ul class="sidebar">
+            <div onclick="hidesidebar()"><a href="" class="close-icon"><svg xmlns="http://www.w3.org/2000/svg" height="26px" viewBox="0 -960 960 960" width="26px" fill="#1f1f1f"><path d="m256-200-56-56 224-224-224-224 56-56 224 224 224-224 56 56-224 224 224 224-56 56-224-224-224 224Z"/></svg></a></div>
+            <li><a href="">Home</a></li>
+            <li><a href="">Tutorial</a></li>
+            <li><a href="">Admission</a></li>
+            <li><a href="">Aspiriant Groups</a></li>
+            <li><a href="">Contact/Help</a></li>
+        </ul>
+        <ul class="nav-links">
+            <li><a href=""><img src="saint.png" alt="Saint-Media"></a></li>
+            <li class="hide"><a href="">Home</a></li>
+            <li class="hide"><a href="">Tutorial</a></li>
+            <li class="hide"><a href="">Admission.</a></li>
+            <li class="hide"><a href="">Aspirant Groups</a></li>
+            <li class="hide"><a href="">Contact/Help</a></li>
+            <li class="menu-button" onclick=showSidebar()><a href="#"><svg xmlns="http://www.w3.org/2000/svg" height="26px" viewBox="0 -960 960 960" width="26px" fill="#1f1f1f"><path d="M120-240v-80h720v80H120Zm0-200v-80h720v80H120Zm0-200v-80h720v80H120Z"/></svg></a></li>
+        </ul>
+    </nav>
+
+    <span class="si">SAINT-MEDIA</span>
+        <section>
+      <p class="sec-p1">Nigeria's Leading Exam Prep Platform</p>
+      <p class="sec-p2">Ace Your Exams. <span>Secure Your Future.</span></p>
+      <p class="sec-p3">Master WASSCE, GCE, NECO, JAMB, and Post-UTME with our comprehensive tutorials and get expert guidance for university admissions.</p>
+      
+      <div class="stats-container">
+        <div class="stat">
+          <span class="stat-number">5,000+</span>
+          <div class="stat-label">Students Helped</div>
+        </div>
+        <div class="stat">
+          <span class="stat-number">98%</span>
+          <div class="stat-label">Success Rate</div>
+        </div>
+        <div class="stat">
+          <span class="stat-number">50+</span>
+          <div class="stat-label">Universities</div>
+        </div>
+      </div>
+
+      <button><a href="https://wa.link/ahwnp5">Start Learning Today ></a></button>
+      <button><a href="https://wa.link/wjybar"><i class="fa-solid fa-users"></i>Join Study Groups</a></button>
+
+      <!-- Add inside your <section> after the stats-container and before the buttons -->
+<div class="feature-image-container">
+    <div class="feature-badge jamb-score">
+        <i class="fa fa-trophy"></i>
+        <div>
+            <div class="badge-title">JAMB Score</div>
+            <div class="badge-value">350+</div>
+        </div>
+    </div>
+    <img src="students.jpg" alt="Students studying" class="feature-image">
+    <div class="feature-badge live-tutorials">
+        <i class="fa fa-tv"></i>
+        <div>
+            <div class="badge-title">Live Tutorials</div>
+            <div class="badge-value">Available 24/7</div>
+        </div>
+    </div>
+</div>
+    </section>
+
+    <section class="sec1">
+      <p>Everything You Need To <span>Succeed</span></p>
+      <p class="grey">From comprehensive tutorials to admission guidance, we provide all the tools and support you need to excel in your academic journey.</p>
+
+      <div class="container">
+       <!-- Replace the <div class="four-mini"> inside .container with the following: -->
+<div class="four-mini">
+  <div class="feature-card">
+    <div class="feature-icon video"><i class="fa fa-video-camera"></i></div>
+    <h3>Video Tutorials</h3>
+    <p>Comprehensive video lessons covering all subjects for WASSCE, GCE, NECO, and JAMB</p>
+    <ul>
+      <li><i class="fa fa-line-chart"></i> HD Quality Videos</li>
+      <li><i class="fa fa-line-chart"></i> Expert Instructors</li>
+      <li><i class="fa fa-line-chart"></i> Offline Access</li>
+    </ul>
+    <a href="https://wa.link/tbdspn" class="learn-more">Learn More</a>
+  </div>
+  <div class="feature-card">
+    <div class="feature-icon admission"><i class="fa fa-university"></i></div>
+    <h3>Admission Guidance</h3>
+    <p>Step-by-step support for university and polytechnic admissions, including application tips and requirements.</p>
+    <ul>
+      <li><i class="fa fa-line-chart"></i> Application Support</li>
+      <li><i class="fa fa-line-chart"></i> Admission Updates</li>
+      <li><i class="fa fa-line-chart"></i> Personalized Advice</li>
+    </ul>
+    <a href="https://wa.link/jv6y5p" class="learn-more">Learn More</a>
+  </div>
+  <div class="feature-card">
+    <div class="feature-icon group"><i class="fa fa-users"></i></div>
+    <h3>Study Groups</h3>
+    <p>Join active study groups to collaborate, share resources, and prepare for exams together.</p>
+    <ul>
+      <li><i class="fa fa-line-chart"></i> Active Communities</li>
+      <li><i class="fa fa-line-chart"></i> Peer Support</li>
+      <li><i class="fa fa-line-chart"></i> Resource Sharing</li>
+    </ul>
+    <a href="#" class="learn-more">Learn More</a>
+  </div>
+  <div class="feature-card">
+    <div class="feature-icon help"><i class="fa fa-comments"></i></div>
+    <h3>Help & Support</h3>
+    <p>Get answers to your questions and technical support from our dedicated team.</p>
+    <ul>
+      <li><i class="fa fa-line-chart"></i> 24/7 Support</li>
+      <li><i class="fa fa-line-chart"></i> FAQs</li>
+      <li><i class="fa fa-line-chart"></i> Live Chat</li>
+    </ul>
+    <a href="#" class="learn-more">Learn More</a>
+  </div>
+</div>
+      </div>
+
+      <div class="div">
+      <p  class="hi"><span>Exams We Cover</span></p>
+      <p class="grey">Comprehensive preparation for all major Nigerian examinations</p>
+
+<div class="exams-list">
+  <div class="exam-card">
+    <h2 class="exam-title">WASSCE</h2>
+    <p class="exam-desc">West African Senior School Certificate Examination</p>
+  </div>
+  <div class="exam-card">
+    <h2 class="exam-title">GCE</h2>
+    <p class="exam-desc">General Certificate of Education</p>
+  </div>
+  <div class="exam-card">
+    <h2 class="exam-title">NECO</h2>
+    <p class="exam-desc">National Examinations Council</p>
+  </div>
+  <div class="exam-card">
+    <h2 class="exam-title">JAMB</h2>
+    <p class="exam-desc">Joint Admissions and Matriculation Board</p>
+  </div>
+  <div class="exam-card">
+    <h2 class="exam-title">Post-UTME</h2>
+    <p class="exam-desc">University Post Unified Tertiary Matriculation Examination</p>
+  </div>
+</div>
+      </div>
+
+      <div class="testimonials">
+  <p><span>Success Stories</span></p>
+  <p class="grey">Hear from students who achieved their academic dreams with Saint Media</p>
+
+  <div class="testimonial-card">
+    <div class="testimonial-header">
+      <i class="fa fa-quote-left"></i>
+      <div class="testimonial-stars">
+        <i class="fa fa-star" style="color:#FFD700"></i>
+        <i class="fa fa-star" style="color:#FFD700"></i>
+        <i class="fa fa-star" style="color:#FFD700"></i>
+        <i class="fa fa-star" style="color:#FFD700"></i>
+        <i class="fa fa-star" style="color:#FFD700"></i>
+      </div>
+    </div>
+    <p class="testimonial-text">
+      "I struggled with Chemistry until I found Saint Media's video tutorials. The explanations were so clear that I went from failing to scoring A1 in WASSCE."
+    </p>
+    <hr>
+    <div class="testimonial-info">
+      <div>
+        <strong>Chidinma Okoro</strong><br>
+        <span class="testimonial-school">University of Nigeria Student</span>
+      </div>
+      <div>
+        <span class="testimonial-exam">WASSCE</span>
+        <p class="testimonial-badge">A1 Chemistry</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="testimonial-card">
+    <div class="testimonial-header">
+      <i class="fa fa-quote-left"></i>
+      <div class="testimonial-stars">
+        <i class="fa fa-star" style="color:#FFD700"></i>
+        <i class="fa fa-star" style="color:#FFD700"></i>
+        <i class="fa fa-star" style="color:#FFD700"></i>
+        <i class="fa fa-star" style="color:#FFD700"></i>
+        <i class="fa fa-star" style="color:#FFD700"></i>
+      </div>
+    </div>
+    <p class="testimonial-text">
+      "The study groups connected me with amazing peers. We motivated each other and shared resources. Best decision I made for my exam prep!"
+    </p>
+    <hr>
+    <div class="testimonial-info">
+      <div>
+        <strong>Emmanuel Bassey</strong><br>
+        <span class="testimonial-school">Covenant University Student</span>
+      </div>
+      <div>
+        <span class="testimonial-exam">JAMB 2023</span>
+        <p class="testimonial-badge">356/400</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="testimonial-card">
+    <div class="testimonial-header">
+      <i class="fa fa-quote-left"></i>
+      <div class="testimonial-stars">
+        <i class="fa fa-star" style="color:#FFD700"></i>
+        <i class="fa fa-star" style="color:#FFD700"></i>
+        <i class="fa fa-star" style="color:#FFD700"></i>
+        <i class="fa fa-star" style="color:#FFD700"></i>
+        <i class="fa fa-star" style="color:#FFD700"></i>
+      </div>
+    </div>
+    <p class="testimonial-text">
+      "Saint Media helped me score 342 in JAMB and secure admission into UNILAG for Medicine. The tutorials were clear and the study groups kept me motivated."
+    </p>
+    <hr>
+    <div class="testimonial-info">
+      <div>
+        <strong>Adebayo Olamide</strong><br>
+        <span class="testimonial-school">University of Lagos Student</span>
+      </div>
+      <div>
+        <span class="testimonial-exam">JAMB 2023</span>
+        <p class="testimonial-badge">342/400</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="testimonial-card">
+    <div class="testimonial-header">
+      <i class="fa fa-quote-left"></i>
+      <div class="testimonial-stars">
+        <i class="fa fa-star" style="color:#FFD700"></i>
+        <i class="fa fa-star" style="color:#FFD700"></i>
+        <i class="fa fa-star" style="color:#FFD700"></i>
+        <i class="fa fa-star" style="color:#FFD700"></i>
+        <i class="fa fa-star" style="color:#FFD700"></i>
+      </div>
+    </div>
+    <p class="testimonial-text">
+      "The admission guidance was invaluable. From choosing the right university to preparing for Post-UTME, Saint Media was there every step of the way."
+    </p>
+    <hr>
+    <div class="testimonial-info">
+      <div>
+        <strong>Fatima Ibrahim</strong><br>
+        <span class="testimonial-school">Ahmadu Bello University Student</span>
+      </div>
+      <div>
+        <span class="testimonial-exam">Post-UTME</span>
+        <p class="testimonial-badge">89%</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+     <p class="grey">Ready to write your own success story?</p>
+     <button>Join 5,000+ successful students</button>
+     <button>98% success rate</button>
+    </section>
+
+    <section class="hero-alt">
+  <h1>Your Academic Success <br><span class="hero-gold">Starts Here</span></h1>
+  <p class="hero-desc">
+    Join thousands of successful students who trusted Saint Media for their exam preparation and university admission journey.
+  </p>
+  <div class="hero-features">
+    <div class="hero-feature">
+      <div class="hero-icon"><i class="fa fa-book"></i></div>
+      <h3>Expert Tutorials</h3>
+      <p>Comprehensive lessons for all subjects</p>
+    </div>
+    <div class="hero-feature">
+      <div class="hero-icon"><i class="fa fa-users"></i></div>
+      <h3>Study Communities</h3>
+      <p>Connect with motivated peers</p>
+    </div>
+    <div class="hero-feature">
+      <div class="hero-icon"><i class="fa fa-trophy"></i></div>
+      <h3>Proven Results</h3>
+      <p>98% success rate guarantee</p>
+    </div>
+  </div>
+  <div class="hero-actions">
+    <a href="https://wa.link/vs5ynl" class="hero-btn"><span>Start Learning Now</span> <i class="fa fa-arrow-right"></i></a>
+    <a href="https://wa.link/o47tvq" class="hero-btn"><span>Consultation</span> <i class="fa fa-arrow-right"></i></a>
+  </div>
+  <div class="hero-stats">
+    <div>
+      <span class="hero-stat-number">5,000+</span>
+      <span class="hero-stat-label">Happy Students</span>
+    </div>
+    <div>
+      <span class="hero-stat-number">98%</span>
+      <span class="hero-stat-label">Success Rate</span>
+    </div>
+    <div>
+      <span class="hero-stat-number">50+</span>
+      <span class="hero-stat-label">Universities</span>
+    </div>
+    <div>
+      <span class="hero-stat-number">24/7</span>
+      <span class="hero-stat-label">Support</span>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-main">
+    <div class="footer-brand">
+      <img src="saint.png" alt="Saint Media Logo" class="footer-logo">
+      <h2>Saint Media</h2>
+      <p>Empowering students for exam success and university admission.</p>
+    </div>
+    <div class="footer-contact">
+      <h3>Contact</h3>
+      <p><i class="fa fa-phone"></i> <a href="tel:+2347014910299">+234 701 491 0299</a></p>
+      <p><i class="fa fa-map-marker"></i> Lagos, Nigeria</p>
+      <a href="https://wa.link/vs5ynl" class="footer-whatsapp">
+        <i class="fa fa-whatsapp"></i> WhatsApp
+      </a>
+    </div>
+    <div class="footer-services">
+      <h3>Services</h3>
+      <ul>
+        <li><a href="#">Exam Tutorials</a></li>
+        <li><a href="#">Admission Guidance</a></li>
+        <li><a href="#">Study Groups</a></li>
+        <li><a href="#">Live Support</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2025 Saint Media. All rights reserved.</p>
+  </div>
+</footer>
+    
+
+
+    <script>
+        function showSidebar() {
+            const sidebar = document.querySelector('.sidebar');
+            sidebar.style.display = 'flex ';
+        }
+        function hidesidebar() {
+            const sidebar = document.querySelector('.sidebar');
+            sidebar.style.display = 'none';
+        }
+    </script>
+</body>
+</html>
